@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#1E2B14"/>
+      <stop offset="55%" stop-color="#0D100F"/>
+      <stop offset="100%" stop-color="#060708"/>
+    </radialGradient>
+    <pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <rect width="800" height="500" fill="url(#p)"/>
+  <rect x="28" y="28" width="744" height="444" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="52" y="52" width="150" height="28" rx="14" fill="#B8FF3B" fill-opacity="0.12" stroke="#B8FF3B" stroke-opacity="0.4"/>
+  <text x="127" y="70" fill="#B8FF3B" font-family="monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">COMPETITION 03</text>
+  <polygon points="400,138 470,178 470,258 400,298 330,258 330,178" fill="#B8FF3B" fill-opacity="0.05" stroke="#B8FF3B" stroke-opacity="0.7" stroke-width="1.8"/><polygon points="400,164 446,190 446,246 400,272 354,246 354,190" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2"/><circle cx="400" cy="218" r="16" fill="#B8FF3B" fill-opacity="0.85"/>
+  <text x="400" y="362" fill="#F5F7F2" font-family="system-ui, sans-serif" font-size="24" font-weight="600" text-anchor="middle">Replace with Event Photo</text>
+  <text x="400" y="394" fill="#8C9387" font-family="monospace" font-size="13" text-anchor="middle">public/achievements/comp-03.jpg</text>
+</svg>

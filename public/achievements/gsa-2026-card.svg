@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="gsaBg" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#1f2e15"/>
+      <stop offset="55%" stop-color="#0b0e0d"/>
+      <stop offset="100%" stop-color="#050607"/>
+    </radialGradient>
+    <linearGradient id="gsaLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8FF3B"/>
+      <stop offset="100%" stop-color="#5a8f1a" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gsaBg)"/>
+  <rect x="28" y="28" width="744" height="444" rx="22" fill="none" stroke="url(#gsaLine)" stroke-width="1.5"/>
+  <rect x="54" y="54" width="166" height="30" rx="15" fill="#B8FF3B" fill-opacity="0.12" stroke="#B8FF3B" stroke-opacity="0.45"/>
+  <text x="137" y="74" fill="#B8FF3B" font-family="monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">LEADERSHIP // 2026</text>
+  <!-- Four-point Gemini-inspired geometric star -->
+  <path d="M400 138 C404 182 418 196 462 200 C418 204 404 218 400 262 C396 218 382 204 338 200 C382 196 396 182 400 138 Z" fill="#B8FF3B" fill-opacity="0.9"/>
+  <circle cx="400" cy="200" r="68" fill="none" stroke="#B8FF3B" stroke-opacity="0.25" stroke-width="1.4" stroke-dasharray="5 7"/>
+  <text x="400" y="328" fill="#F5F7F2" font-family="system-ui, sans-serif" font-size="30" font-weight="700" text-anchor="middle">Google Student Ambassador</text>
+  <text x="400" y="362" fill="#B8FF3B" font-family="monospace" font-size="15" letter-spacing="2" text-anchor="middle">PROGRAM 2026 &middot; SELECTED</text>
+  <text x="400" y="400" fill="#9AA096" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">Newton School of Technology &middot; Rishihood University</text>
+</svg>
